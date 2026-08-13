@@ -33,3 +33,4 @@ Search Console:
 3. Request indexing for /exodus-download/
 4. Request indexing for /exodus-backup/ or /exodus-restore-wallet/
 5. Let remaining URLs be discovered through sitemap + internal links.
+DEPLOY TRIGGER
