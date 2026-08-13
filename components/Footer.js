@@ -1,0 +1,1 @@
+export default function Footer(){return <footer className="footer"><div className="wrap"><strong>Wallet Help Center</strong><br/>Independent educational website. Not affiliated with, endorsed by, or operated by Exodus Movement, Inc. Never enter a recovery phrase, private key, wallet password or other wallet secret on this website.</div></footer>}
